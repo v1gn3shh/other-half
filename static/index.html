@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>other half</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section class="left">
+      <p class="eyebrow">other half</p>
+      <p class="star" aria-hidden="true">★</p>
+      <h1 id="headline"></h1>
+      <p id="blurb" class="blurb"></p>
+      <div id="actions" class="actions"></div>
+      <p id="link" class="link"></p>
+      <p id="error" class="error" role="alert"></p>
+    </section>
+
+    <section class="middle">
+      <div id="strip" class="strip"></div>
+    </section>
+
+    <section class="right">
+      <div id="setup" class="setup" hidden>
+        <label for="song">your song <span>(optional audio file, under 2 MB)</span></label>
+        <input id="song" type="file" accept="audio/*">
+        <label for="c0">a line for each pose <span>(optional)</span></label>
+        <input id="c0" maxlength="80" placeholder="say hi">
+        <input id="c1" maxlength="80" placeholder="your silliest face">
+        <input id="c2" maxlength="80" placeholder="miss me?">
+        <input id="c3" maxlength="80" placeholder="half a heart">
+      </div>
+      <div id="cue" class="cue" hidden>
+        <p id="caption" aria-live="polite"></p>
+        <div id="bars" class="bars"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
